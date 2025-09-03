@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgb(119, 3, 235),white);
+   height: 100vh;
+
+}
+
+h1 {
+    color: darkblue;
+    margin-top: 0%;
+    animation: slideDown 1s ease-out;
+}
+
+button {
+    background-color: rgb(119, 3, 235);
+    color: rgb(239, 237, 237);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+button:hover {
+    background-color: rgb(239, 239, 243);
+    color: rgb(119, 3, 235);
+    font-weight: bold;
+    border: 1px solid rgb(119, 3, 235);
+    box-shadow: 0px 0px 10px;
+}
+.h2{
+    color: white;
+    text-align: center;
+    font-size: 800;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    animation-timing-function: ease-in-out;
+    margin-top: 20px;
+}
+div:hover{
+    box-shadow: 0px 0px 20px;
+    transform: scale(1.02);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+.nav{
+    background: ;
+    padding: 20px;
+    box-shadow: 0px 0px 10px;
+}
